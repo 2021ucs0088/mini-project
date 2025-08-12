@@ -1,15 +1,11 @@
 📖 Recipe Book — Angular Project
 🔹 Project Overview
-A web application built using Angular that allows users to browse and save recipes. Admin users can manage recipes by 
-1-adding,
-2-editing
-3-deleting them.
+A web application built with Angular where users can browse, save recipes, and admins can manage recipes.
 
-🔹 Features
-👨‍🍳 User Features
+🔹 Key Features
 View a list of recipes
 Save favorite recipes
-🛠️ Admin Features
+Admin can:
 Add new recipes
 Edit existing recipes
 Delete recipes
@@ -18,26 +14,28 @@ Angular
 TypeScript
 HTML & CSS
 Angular Router
- Getting Started
-📦 Clone the Repository
+
+Clone the repository:
 git clone https://github.com/2021ucs0088/mini-project.git
 cd mini-project
 
 
 
-📥 Install Dependencies-
-    npm install
+Install dependencies:
+npm install
 
-🚀 Run the Application-
-     ng server
 
-Visit http://localhost:4200 in your browser to view the app.
+Run the application:
+ng serve
+
+Visit http://localhost:4200 in your browser.
 
 🔹 Future Improvements
-🔐 Add user authentication
-🌐 Connect to a backend API
-🔍 Add search and filter functionality
-🧪 Add unit tests
+Add user authentication
+Connect to a backend API
+Add search and filter functionality
+Add unit tests
 🔹 Author
 Bhanu Prakash
 Trainee Developer at Digit Insurance
+organize this in better way for readme file
