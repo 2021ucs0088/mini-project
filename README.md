@@ -36,6 +36,6 @@ Connect to a backend API
 Add search and filter functionality
 Add unit tests
 🔹 Author
-Bhanu Prakash
+Bhanu Prakash ,Sapna Rani ,gundlaPalli Mahesh ,Pala Renuka 
 Trainee Developer at Digit Insurance
 organize this in better way for readme file
