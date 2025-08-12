@@ -1,27 +1,43 @@
-# MiniProject
+📖 Recipe Book — Angular Project
+🔹 Project Overview
+A web application built using Angular that allows users to browse and save recipes. Admin users can manage recipes by 
+1-adding,
+2-editing
+3-deleting them.
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.20.
+🔹 Features
+👨‍🍳 User Features
+View a list of recipes
+Save favorite recipes
+🛠️ Admin Features
+Add new recipes
+Edit existing recipes
+Delete recipes
+🔹 Tech Stack
+Angular
+TypeScript
+HTML & CSS
+Angular Router
+ Getting Started
+📦 Clone the Repository
+git clone https://github.com/2021ucs0088/mini-project.git
+cd mini-project
 
-## Development server
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
 
-## Code scaffolding
+📥 Install Dependencies-
+    npm install
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+🚀 Run the Application-
+     ng server
 
-## Build
+Visit http://localhost:4200 in your browser to view the app.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+🔹 Future Improvements
+🔐 Add user authentication
+🌐 Connect to a backend API
+🔍 Add search and filter functionality
+🧪 Add unit tests
+🔹 Author
+Bhanu Prakash
+Trainee Developer at Digit Insurance
